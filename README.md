@@ -13,9 +13,9 @@ AI 产品经理 · AIGC 影视导演 · OPC 创业者 · 五部短剧在红果�
 
 | 项目 | 类型 | 简介 |
 | --- | --- | --- |
-| [**jianfang（剪坊）**](https://github.com/tuyetloanpham08-png/jianfang) | macOS 原生应用 · Swift | 用 AI 做出来的本地 macOS 视频剪辑软件：不登录、不订阅、断网可用、素材不上传 |
-| [**x-velocity-rocket**](https://github.com/tuyetloanpham08-png/x-velocity-rocket) | Chrome / Edge 扩展 · JS | 适配 2026 X 新版网页 UI 的免费推文每小时曝光流速插件（🌱/🚀/🔥 + 收藏率悬浮卡 + 流速榜，兼容 XHunt，纯本地零外联） |
-| [**miller-skills**](https://github.com/tuyetloanpham08-png/miller-skills) | AI Agent Skills 合集 | 面向 AI 创作者与一人公司的公开 Agent Skills，与 [miliagent.com](https://miliagent.com) 及 X 深度长文同步更新 |
+| [**jianfang（剪坊）**](https://github.com/miller-ai-lab/jianfang) | macOS 原生应用 · Swift | 用 AI 做出来的本地 macOS 视频剪辑软件：不登录、不订阅、断网可用、素材不上传 |
+| [**x-velocity-rocket**](https://github.com/miller-ai-lab/x-velocity-rocket) | Chrome / Edge 扩展 · JS | 适配 2026 X 新版网页 UI 的免费推文每小时曝光流速插件（🌱/🚀/🔥 + 收藏率悬浮卡 + 流速榜，兼容 XHunt，纯本地零外联） |
+| [**miller-skills**](https://github.com/miller-ai-lab/miller-skills) | AI Agent Skills 合集 | 面向 AI 创作者与一人公司的公开 Agent Skills，与 [miliagent.com](https://miliagent.com) 及 X 深度长文同步更新 |
 
 ---
 
@@ -31,4 +31,4 @@ AI 产品经理 · AIGC 影视导演 · OPC 创业者 · 五部短剧在红果�
 
 - **X / Twitter**：[@TuyetloanP81840](https://x.com/TuyetloanP81840) — 日常更新 AI 影视实战、模型横评与开源工具发布
 - **个人网站**：[miliagent.com](https://miliagent.com) — 作品展示、图文教程与公开 Skills 导航
-- **教程配套 Fork**：[SonicVale](https://github.com/tuyetloanpham08-png/SonicVale)（AI 短剧后期配音教程导流说明，代码版权归原项目所有）
+- **教程配套 Fork**：[SonicVale](https://github.com/miller-ai-lab/SonicVale)（AI 短剧后期配音教程导流说明，代码版权归原项目所有）
